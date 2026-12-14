@@ -70,7 +70,7 @@
   # for a list of additional drivers see packages/linux-drivers
   # Space separated list is supported,
   # e.g. ADDITIONAL_DRIVERS+=" DRIVER1 DRIVER2"
-    ADDITIONAL_DRIVERS+=""
+    ADDITIONAL_DRIVERS+=" s9082c"
 
   # additional packages to install:
     ADDITIONAL_PACKAGES+=" amvdec-tee dtc emmctool flashrom mactool pciutils"
